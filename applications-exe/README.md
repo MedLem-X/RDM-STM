@@ -13,13 +13,12 @@ Interface moderne (thème clair/sombre), calculs instantanés, schémas et diagr
 
 ---
 
-## Trois versions, trois dossiers
+## Versions
 
 | Dossier | Contenu | Pour qui |
 |---|---|---|
-| **`1-Version-Portable/`** | `RDM-STM.exe` | Utilisation immédiate, clé USB, aucune installation |
-| **`2-Version-Web/`** | `index.html`, `Lancer.bat`, `css/`, `js/` | Navigateur, sans exécutable |
-| **`3-Version-Installable/`** | `RDM-STM-Setup.exe` | Installation avec raccourci Bureau et menu Démarrer |
+| **`Version-Portable/`** | `RDM-STM.exe` | Utilisation immédiate, clé USB, aucune installation |
+| **`Version-Installable/`** | `RDM-STM-Setup.exe` | Installation avec raccourci Bureau et menu Démarrer |
 
 Chaque dossier contient un fichier **`Lisez-moi.txt`** avec ses instructions propres. Le dossier `build/` ne contient que les sources de compilation.
 
@@ -58,7 +57,6 @@ Options disponibles : `/DIR="D:\Apps\RDM STM"`, `/NODESKTOP`, `/NOSTARTMENU`, `/
 Aucune installation, aucun serveur, aucune connexion Internet.
 
 - **Version portable** : double-cliquer sur **`1-Version-Portable/RDM-STM.exe`** — application autonome (un seul fichier, ~1,1 Mo, rendu WebView2).
-- **Version web** : double-cliquer sur **`2-Version-Web/Lancer.bat`**, ou ouvrir `2-Version-Web/index.html` dans un navigateur récent (Chrome, Edge, Firefox).
 
 > **Prérequis de l'exécutable** : Windows 10/11 avec le runtime **Microsoft Edge WebView2** (déjà présent sur la plupart des PC, installé avec Edge). Si WebView2 manque, le programme propose d'ouvrir la version navigateur.
 >
@@ -139,29 +137,9 @@ rdm-stm/
 ├─ 1-Version-Portable/
 │  ├─ RDM-STM.exe               application autonome (WebView2)
 │  └─ Lisez-moi.txt
-├─ 2-Version-Web/
-│  ├─ index.html                structure de la page, onglets, aide
-│  ├─ Lancer.bat                lancement Windows
-│  ├─ Lisez-moi.txt
-│  ├─ css/
-│  │  └─ styles.css             thème, mise en page, styles d'impression
-│  └─ js/
-│     ├─ data.js                matériaux, profilés IPE, sections
-│     ├─ calc.js                moteur de calcul des 4 modules
-│     ├─ draw.js                schémas et diagrammes SVG
-│     ├─ views.js               formulaires et composants d'interface
-│     ├─ results.js             cartes de résultats et visualisations
-│     └─ app.js                 état, événements, persistance, thème
-├─ 3-Version-Installable/
+├─ 2-Version-Installable/
 │  ├─ RDM-STM-Setup.exe         installateur (raccourci Bureau, menu Démarrer)
 │  └─ Lisez-moi.txt
-└─ build/                       sources de compilation (non distribuées)
-   ├─ App.cs                    hôte WebView2 de la version portable
-   ├─ Setup.cs                  assistant d'installation
-   ├─ Uninstall.cs              désinstallateur
-   ├─ InstallerCommon.cs        logique commune d'installation
-   ├─ build-tout.ps1            recompilation des trois exécutables
-   └─ webview2/                 DLL du runtime WebView2
 ```
 
 ---
