@@ -1,0 +1,27 @@
+RDM STM by M. Lemsyeh — VERSION WEB
+====================================
+
+Calculateur de Résistance des Matériaux — 2e Bac STM (Maroc)
+Propriétaire : Med Lemsyeh — https://www.joussour.ma
+
+UTILISATION
+-----------
+- Double-cliquer sur Lancer.bat
+  (ou ouvrir index.html dans un navigateur récent : Chrome, Edge, Firefox).
+
+Aucune installation, aucun serveur, aucune connexion Internet :
+tous les fichiers nécessaires sont dans ce dossier.
+
+CONTENU
+-------
+index.html      structure de la page, onglets, aide
+Lancer.bat      lancement Windows
+css/styles.css  thème, mise en page, styles d'impression
+js/             moteur de calcul, schémas SVG, interface, persistance
+
+IMPORTANT
+---------
+Conserver la structure des dossiers (index.html, css/, js/) :
+les fichiers sont liés entre eux par des chemins relatifs.
+
+Cette version fonctionne aussi en file:// (double-clic direct sur index.html).
