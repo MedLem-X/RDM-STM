@@ -71,6 +71,6 @@ Exécuter quand même.
 
 Téléchargement
 --------------
-(télécharger ici)[https://github.com/MedLem-X/RDM-STM/releases/tag/RDM-STM]
+[télécharger ici](https://github.com/MedLem-X/RDM-STM/releases/tag/RDM-STM)
 
 
