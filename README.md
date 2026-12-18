@@ -69,3 +69,8 @@ L'installateur n'est pas signé numériquement. Si Windows SmartScreen
 l'affiche après un téléchargement : Informations complémentaires >
 Exécuter quand même.
 
+Téléchargement
+--------------
+(télécharger ici)[https://github.com/MedLem-X/RDM-STM/releases/tag/RDM-STM]
+
+
